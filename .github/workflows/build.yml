@@ -1,0 +1,66 @@
+name: Compilar Digipoke (Windows)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  GODOT_VERSION: "4.8"
+
+jobs:
+  windows:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Descargar Godot y plantillas de exportación
+        run: |
+          set -e
+          BASE="https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable"
+          curl -fsSL -o godot.zip "$BASE/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          curl -fsSL -o templates.tpz "$BASE/Godot_v${GODOT_VERSION}-stable_export_templates.tpz"
+          unzip -q godot.zip
+          mv "Godot_v${GODOT_VERSION}-stable_linux.x86_64" godot
+          chmod +x godot
+          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable"
+          unzip -q templates.tpz -d tpl
+          mv tpl/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable/"
+          ./godot --version
+
+      - name: Importar el proyecto (muestra errores de los scripts)
+        run: ./godot --headless --path . --import 2>&1 | tee import.log || true
+
+      - name: Exportar a Windows
+        run: |
+          mkdir -p build/windows
+          ./godot --headless --path . --export-release "Windows Desktop" build/windows/Digipoke.exe 2>&1 | tee export.log
+          test -f build/windows/Digipoke.exe
+
+      - name: Empaquetar
+        run: |
+          cd build/windows
+          zip -q Digipoke-Windows.zip Digipoke.exe
+          ls -la
+
+      - name: Guardar el resultado como archivo descargable
+        uses: actions/upload-artifact@v4
+        with:
+          name: Digipoke-Windows
+          path: |
+            build/windows/Digipoke-Windows.zip
+            import.log
+            export.log
+
+      - name: Publicar en Releases (siempre la última versión)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete ultima --yes --cleanup-tag || true
+          gh release create ultima build/windows/Digipoke-Windows.zip \
+            --title "Digipoke - última versión" \
+            --notes "Compilación automática del último cambio. Descomprime y abre Digipoke.exe." \
+            --prerelease
