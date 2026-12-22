@@ -6,6 +6,9 @@ on:
     branches: [main]
     paths: ["src/**", "scenes/**", "tools/captura.gd", "art/**", ".github/workflows/capturas.yml"]
 
+permissions:
+  contents: write
+
 env:
   GODOT_VERSION: "4.8"
 
@@ -48,3 +51,14 @@ jobs:
           path: |
             build/capturas
             capturas.log
+
+      - name: Guardar las capturas en la rama "capturas"
+        if: always()
+        run: |
+          cd build/capturas
+          git init -q -b capturas
+          git config user.name "capturas-bot"
+          git config user.email "capturas-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Capturas de ${GITHUB_SHA::7}" || exit 0
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" capturas
