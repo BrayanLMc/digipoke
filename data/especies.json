@@ -1,0 +1,814 @@
+[
+ {
+  "t": "fuego",
+  "n": [
+   "Brasito",
+   "Flamarok",
+   "Volcanrex",
+   "Solarión"
+  ],
+  "ev": [
+   1,
+   16,
+   36,
+   60
+  ]
+ },
+ {
+  "t": "agua",
+  "n": [
+   "Gotín",
+   "Marejón",
+   "Tsunagar",
+   "Oceanión"
+  ],
+  "ev": [
+   1,
+   16,
+   36,
+   60
+  ]
+ },
+ {
+  "t": "planta",
+  "n": [
+   "Hojito",
+   "Ramazor",
+   "Selvagar",
+   "Gaiarión"
+  ],
+  "ev": [
+   1,
+   16,
+   36,
+   60
+  ]
+ },
+ {
+  "t": "planta",
+  "mapa": 0,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Pelusín",
+   "Vellocín",
+   "Lanarex",
+   "Cumulorión"
+  ],
+  "ev": [
+   1,
+   12,
+   34,
+   54
+  ],
+  "mit": false
+ },
+ {
+  "t": "rayo",
+  "mapa": 0,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Chispín",
+   "Chispanto",
+   "Fulgurión"
+  ],
+  "ev": [
+   1,
+   12,
+   34
+  ],
+  "mit": false
+ },
+ {
+  "t": "roca",
+  "mapa": 0,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Guijo",
+   "Guijarrón"
+  ],
+  "ev": [
+   1,
+   12
+  ],
+  "mit": false
+ },
+ {
+  "t": "planta",
+  "mapa": 0,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Rey Pelusa"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "planta",
+  "mapa": 1,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Setón",
+   "Hongolor",
+   "Micelión"
+  ],
+  "ev": [
+   1,
+   20,
+   42
+  ],
+  "mit": false
+ },
+ {
+  "t": "sombra",
+  "mapa": 1,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Murcito",
+   "Quiróptex",
+   "Vespertrix"
+  ],
+  "ev": [
+   1,
+   20,
+   42
+  ],
+  "mit": false
+ },
+ {
+  "t": "rayo",
+  "mapa": 1,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Zumbak",
+   "Abejarcón"
+  ],
+  "ev": [
+   1,
+   20
+  ],
+  "mit": false
+ },
+ {
+  "t": "planta",
+  "mapa": 1,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Arbolón"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "agua",
+  "mapa": 2,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Pinzón",
+   "Tenazor",
+   "Crustarex"
+  ],
+  "ev": [
+   1,
+   28,
+   50
+  ],
+  "mit": false
+ },
+ {
+  "t": "rayo",
+  "mapa": 2,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Medulux",
+   "Lumedusa",
+   "Abismedus",
+   "Reina Abismal"
+  ],
+  "ev": [
+   1,
+   28,
+   50,
+   70
+  ],
+  "mit": false
+ },
+ {
+  "t": "agua",
+  "mapa": 2,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Burbak",
+   "Burbujarrón",
+   "Marburbón"
+  ],
+  "ev": [
+   1,
+   28,
+   50
+  ],
+  "mit": false
+ },
+ {
+  "t": "agua",
+  "mapa": 2,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Krakelo"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "roca",
+  "mapa": 3,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Pedrusco",
+   "Roquedón",
+   "Colosaurio"
+  ],
+  "ev": [
+   1,
+   36,
+   58
+  ],
+  "mit": true
+ },
+ {
+  "t": "roca",
+  "mapa": 3,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Taladrix",
+   "Excavorn",
+   "Tectonyx"
+  ],
+  "ev": [
+   1,
+   36,
+   58
+  ],
+  "mit": true
+ },
+ {
+  "t": "sombra",
+  "mapa": 3,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Sombrin",
+   "Umbrión"
+  ],
+  "ev": [
+   1,
+   36
+  ],
+  "mit": false
+ },
+ {
+  "t": "hielo",
+  "mapa": 3,
+  "r": 3,
+  "jefe": false,
+  "n": [
+   "Gemar",
+   "Gemarax",
+   "Gemaritán"
+  ],
+  "ev": [
+   1,
+   33,
+   58
+  ]
+ },
+ {
+  "t": "roca",
+  "mapa": 3,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Golemax"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "rayo",
+  "mapa": 4,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Voltín",
+   "Voltarón",
+   "Trueneón"
+  ],
+  "ev": [
+   1,
+   44,
+   66
+  ],
+  "mit": false
+ },
+ {
+  "t": "roca",
+  "mapa": 4,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Tuerkon",
+   "Engranox"
+  ],
+  "ev": [
+   1,
+   44
+  ],
+  "mit": false
+ },
+ {
+  "t": "rayo",
+  "mapa": 4,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Plasmir",
+   "Plasmarex"
+  ],
+  "ev": [
+   1,
+   44
+  ],
+  "mit": false
+ },
+ {
+  "t": "sombra",
+  "mapa": 4,
+  "r": 3,
+  "jefe": false,
+  "n": [
+   "Cablix",
+   "Cableón",
+   "Dinamodrak"
+  ],
+  "ev": [
+   1,
+   44,
+   66
+  ],
+  "mit": false
+ },
+ {
+  "t": "rayo",
+  "mapa": 4,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Megavolt"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "fuego",
+  "mapa": 5,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Lavín",
+   "Magmín",
+   "Volcarón",
+   "Infernúcleo"
+  ],
+  "ev": [
+   1,
+   52,
+   74,
+   92
+  ],
+  "mit": false
+ },
+ {
+  "t": "fuego",
+  "mapa": 5,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Cenizo",
+   "Brasilobo",
+   "Aurazor"
+  ],
+  "ev": [
+   1,
+   52,
+   74
+  ],
+  "mit": true
+ },
+ {
+  "t": "roca",
+  "mapa": 5,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Magmaur",
+   "Magmatitán"
+  ],
+  "ev": [
+   1,
+   52
+  ],
+  "mit": false
+ },
+ {
+  "t": "fuego",
+  "mapa": 5,
+  "r": 3,
+  "jefe": false,
+  "n": [
+   "Fenixio",
+   "Fénixaro",
+   "Solfénix"
+  ],
+  "ev": [
+   1,
+   52,
+   74
+  ],
+  "mit": false
+ },
+ {
+  "t": "fuego",
+  "mapa": 5,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Ignarok"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "hielo",
+  "mapa": 6,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Copito",
+   "Nevisca",
+   "Ventiscón",
+   "Cristalión"
+  ],
+  "ev": [
+   1,
+   52,
+   74,
+   92
+  ],
+  "mit": false
+ },
+ {
+  "t": "hielo",
+  "mapa": 6,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Yetín",
+   "Yetón",
+   "Abominax"
+  ],
+  "ev": [
+   1,
+   52,
+   74
+  ],
+  "mit": false
+ },
+ {
+  "t": "hielo",
+  "mapa": 6,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Auroral",
+   "Aurorión"
+  ],
+  "ev": [
+   1,
+   52
+  ],
+  "mit": false
+ },
+ {
+  "t": "agua",
+  "mapa": 6,
+  "r": 3,
+  "jefe": false,
+  "n": [
+   "Colmillar",
+   "Mamutusk"
+  ],
+  "ev": [
+   1,
+   52
+  ],
+  "mit": false
+ },
+ {
+  "t": "hielo",
+  "mapa": 6,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Glaciator"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "sombra",
+  "mapa": 7,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Espectro",
+   "Fantasmón",
+   "Espectrarca"
+  ],
+  "ev": [
+   1,
+   52,
+   74
+  ],
+  "mit": false
+ },
+ {
+  "t": "sombra",
+  "mapa": 7,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Calavix",
+   "Osamenta",
+   "Esqueletrón",
+   "Lich Calavex"
+  ],
+  "ev": [
+   1,
+   52,
+   74,
+   92
+  ],
+  "mit": false
+ },
+ {
+  "t": "roca",
+  "mapa": 7,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Momirak",
+   "Faraomira"
+  ],
+  "ev": [
+   1,
+   52
+  ],
+  "mit": false
+ },
+ {
+  "t": "sombra",
+  "mapa": 7,
+  "r": 3,
+  "jefe": false,
+  "n": [
+   "Nocturno",
+   "Estrigón"
+  ],
+  "ev": [
+   1,
+   52
+  ],
+  "mit": false
+ },
+ {
+  "t": "sombra",
+  "mapa": 7,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Umbralord"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "dragon",
+  "mapa": 8,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Wyvernix",
+   "Aerodrake",
+   "Cielorrax"
+  ],
+  "ev": [
+   1,
+   52,
+   74
+  ],
+  "mit": true
+ },
+ {
+  "t": "dragon",
+  "mapa": 8,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Dracolín",
+   "Dracovolo",
+   "Dragonarca"
+  ],
+  "ev": [
+   1,
+   52,
+   74
+  ],
+  "mit": false
+ },
+ {
+  "t": "rayo",
+  "mapa": 8,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Tormentar",
+   "Huracarón"
+  ],
+  "ev": [
+   1,
+   52
+  ],
+  "mit": false
+ },
+ {
+  "t": "hielo",
+  "mapa": 8,
+  "r": 3,
+  "jefe": false,
+  "n": [
+   "Celestor",
+   "Celestorax",
+   "Celestoritán"
+  ],
+  "ev": [
+   1,
+   58,
+   88
+  ]
+ },
+ {
+  "t": "dragon",
+  "mapa": 8,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Dracomega"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "sombra",
+  "mapa": 9,
+  "r": 0,
+  "jefe": false,
+  "n": [
+   "Glitchon",
+   "Glitchbyte",
+   "Corruptor"
+  ],
+  "ev": [
+   1,
+   52,
+   74
+  ],
+  "mit": false
+ },
+ {
+  "t": "dragon",
+  "mapa": 9,
+  "r": 1,
+  "jefe": false,
+  "n": [
+   "Cibergon",
+   "Ciberdrakon"
+  ],
+  "ev": [
+   1,
+   52
+  ],
+  "mit": false
+ },
+ {
+  "t": "rayo",
+  "mapa": 9,
+  "r": 2,
+  "jefe": false,
+  "n": [
+   "Nexabyte",
+   "Nexamatriz"
+  ],
+  "ev": [
+   1,
+   52
+  ],
+  "mit": false
+ },
+ {
+  "t": "fuego",
+  "mapa": 9,
+  "r": 3,
+  "jefe": false,
+  "n": [
+   "Omegarex",
+   "Omegazaur",
+   "Alfarex Prime"
+  ],
+  "ev": [
+   1,
+   52,
+   74
+  ],
+  "mit": false
+ },
+ {
+  "t": "dragon",
+  "mapa": 9,
+  "r": 4,
+  "jefe": true,
+  "n": [
+   "Primordion"
+  ],
+  "ev": [
+   1
+  ]
+ },
+ {
+  "t": "dragon",
+  "n": [
+   "Zefirón"
+  ],
+  "ev": [
+   1
+  ],
+  "r": 5,
+  "leg": true,
+  "mapa": 4
+ },
+ {
+  "t": "agua",
+  "n": [
+   "Abisarkon"
+  ],
+  "ev": [
+   1
+  ],
+  "r": 5,
+  "leg": true,
+  "mapa": 4
+ },
+ {
+  "t": "roca",
+  "n": [
+   "Terramut"
+  ],
+  "ev": [
+   1
+  ],
+  "r": 5,
+  "leg": true,
+  "mapa": 4
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "pocion": [
+  "🧪 Poción",
+  20,
+  "Cura 40%"
+ ],
+ "super": [
+  "💖 Superpoción",
+  60,
+  "Cura 75%"
+ ],
+ "maxp": [
+  "🌈 Poción Max",
+  120,
+  "Cura todo"
+ ],
+ "revivir": [
+  "💫 Revivir",
+  150,
+  "Levanta a un caído"
+ ],
+ "energia": [
+  "🔋 Elíxir",
+  30,
+  "Energía completa"
+ ],
+ "bola": [
+  "🔴 Esfera",
+  15,
+  "Captura"
+ ],
+ "ultra": [
+  "🟣 Ultraesfera",
+  45,
+  "Captura mejor"
+ ],
+ "maestra": [
+  "👑 Esfera Maestra",
+  600,
+  "Captura segura"
+ ],
+ "xatq": [
+  "⚔️ X Ataque",
+  50,
+  "+30% ataque"
+ ],
+ "xdef": [
+  "🛡️ X Defensa",
+  50,
+  "+30% defensa"
+ ],
+ "caramelo": [
+  "🍬 Caramelo",
+  200,
+  "+1 nivel al líder"
+ ]
+}

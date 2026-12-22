@@ -1,0 +1,98 @@
+{
+ "1": {
+  "n": "Kai",
+  "mt": "mt6",
+  "pre": [
+   {
+    "n": "Kai",
+    "t": "¡Ahí estás! Soy Kai. Llevo días siguiendo tu rastro por el bosque."
+   },
+   {
+    "n": "Kai",
+    "t": "Mi abuelo decía que un Digipoke se vuelve fuerte cuando alguien cree en él. Voy a demostrar que tengo razón. ¡Pelea!"
+   }
+  ],
+  "post": [
+   {
+    "n": "Kai",
+    "t": "Tsk… tienes buen equipo. Pero la próxima vez no será tan fácil."
+   },
+   {
+    "n": "Kai",
+    "t": "Por cierto: unos tipos de negro rondan las rutas. Dicen ser del «Equipo Eclipse». Ten cuidado."
+   }
+  ]
+ },
+ "4": {
+  "n": "Kai",
+  "mt": "mt2",
+  "pre": [
+   {
+    "n": "Kai",
+    "t": "¿Ya vas por la cuarta medalla? Yo entrené en la Central Voltaica toda la semana."
+   },
+   {
+    "n": "Kai",
+    "t": "No te confíes porque me ganaste una vez. ¡Esta vez voy en serio!"
+   }
+  ],
+  "post": [
+   {
+    "n": "Kai",
+    "t": "Perdí… otra vez. Pero me di cuenta de algo."
+   },
+   {
+    "n": "Kai",
+    "t": "Tú no peleas solo por ganar. Peleas por alguien. Eso se nota en cómo cuidas a tu equipo."
+   }
+  ]
+ },
+ "7": {
+  "n": "Kai",
+  "mt": "mt4",
+  "pre": [
+   {
+    "n": "Kai",
+    "t": "La nieve me recuerda que quien se rinde pierde dos veces. Por eso sigo aquí."
+   },
+   {
+    "n": "Kai",
+    "t": "Mi equipo está al máximo. ¡Veamos si el tuyo también!"
+   }
+  ],
+  "post": [
+   {
+    "n": "Kai",
+    "t": "Increíble. Escucha: vi la base del Equipo Eclipse. Quieren romper los sellos de los legendarios."
+   },
+   {
+    "n": "Kai",
+    "t": "Los sellos solo se abren ante un Campeón de la Liga. Llega a la cima antes de que ellos te lo quiten."
+   }
+  ]
+ },
+ "9": {
+  "n": "Kai",
+  "mt": "mt8",
+  "pre": [
+   {
+    "n": "Kai",
+    "t": "Última vez antes de la Liga. Quiero que llegues a la final, pero primero tendrás que pasar sobre mí."
+   },
+   {
+    "n": "Kai",
+    "t": "¡Sin contenerte! Es lo que merece un rival de verdad."
+   }
+  ],
+  "post": [
+   {
+    "n": "Kai",
+    "t": "Gracias. Ahora sé que perder también hace crecer."
+   },
+   {
+    "n": "Kai",
+    "t": "Nos vemos en la cima, futuro Campeón. Y cuida los sellos."
+   }
+  ]
+ }
+}

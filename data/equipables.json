@@ -1,0 +1,47 @@
+{
+ "nada": [
+  "—",
+  0,
+  ""
+ ],
+ "baya": [
+  "🫐 Baya Vital",
+  120,
+  "Cura 30% al bajar de la mitad (1 vez por combate)"
+ ],
+ "amuleto": [
+  "🔱 Amuleto Poder",
+  350,
+  "+12% ataque"
+ ],
+ "cinta": [
+  "🎗️ Cinta Veloz",
+  300,
+  "+20% velocidad"
+ ],
+ "chaleco": [
+  "🦺 Chaleco",
+  350,
+  "+15% defensa"
+ ],
+ "huevo": [
+  "🍀 Trébol XP",
+  500,
+  "+30% XP"
+ ],
+ "restos": [
+  "🍃 Restos",
+  380,
+  "Recupera 6% de vida cada turno"
+ ],
+ "lente": [
+  "🔍 Lente Aguda",
+  420,
+  "+12% de golpe crítico extra"
+ ],
+ "foco": [
+  "🧿 Banda Foco",
+  450,
+  "Aguanta un golpe mortal con vida llena (1 vez)"
+ ]
+}

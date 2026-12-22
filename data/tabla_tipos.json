@@ -1,0 +1,35 @@
+{
+ "fuego": [
+  "planta",
+  "hielo"
+ ],
+ "agua": [
+  "fuego",
+  "roca"
+ ],
+ "planta": [
+  "agua",
+  "roca"
+ ],
+ "rayo": [
+  "agua"
+ ],
+ "roca": [
+  "fuego",
+  "rayo",
+  "hielo"
+ ],
+ "hielo": [
+  "planta",
+  "dragon"
+ ],
+ "sombra": [
+  "sombra",
+  "rayo"
+ ],
+ "dragon": [
+  "dragon",
+  "sombra"
+ ],
+ "normal": []
+}

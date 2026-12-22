@@ -1,0 +1,10 @@
+{
+ "fuego": "Llama viva: +25% ataque con poca vida",
+ "agua": "Torrente: +25% ataque con poca vida",
+ "planta": "Fotosíntesis: recupera vida cada turno",
+ "rayo": "Estática: puede paralizar al atacante",
+ "roca": "Dureza: aguanta un golpe mortal con vida llena",
+ "hielo": "Manto gélido: no se congela",
+ "sombra": "Acecho: más golpes críticos",
+ "dragon": "Escamas: recibe 10% menos daño"
+}

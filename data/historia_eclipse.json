@@ -1,0 +1,106 @@
+{
+ "2": {
+  "n": "Recluta Eclipse",
+  "pre": [
+   {
+    "n": "Recluta Eclipse",
+    "t": "¡Alto ahí! Soy del Equipo Eclipse. Los Digipokes más fuertes deben servir a un solo dueño: el Líder Vorak."
+   }
+  ],
+  "post": [
+   {
+    "n": "Recluta Eclipse",
+    "t": "Perdí… Pero el Comandante Nox te espera en la siguiente ciudad. ¡Él sí te detendrá!"
+   }
+  ]
+ },
+ "3": {
+  "n": "Comandante Nox",
+  "nE": 5,
+  "dif": 2,
+  "mt": "mt1",
+  "pre": [
+   {
+    "n": "Comandante Nox",
+    "t": "Así que eres tú quien ha derrotado a mis reclutas. Mide tu energía… hay algo especial en ti."
+   },
+   {
+    "n": "Comandante Nox",
+    "t": "Necesitamos los sellos de los santuarios. Los legendarios dormidos nos darán el poder de una región entera."
+   }
+  ],
+  "post": [
+   {
+    "n": "Comandante Nox",
+    "t": "Imposible… Pero el plan sigue. La Comandante Brea se encargará de ti."
+   }
+  ]
+ },
+ "5": {
+  "n": "Recluta Eclipse",
+  "pre": [
+   {
+    "n": "Recluta Eclipse",
+    "t": "Oí que derrotaste a Nox. No importa: en la base ya preparan el siguiente paso."
+   }
+  ],
+  "post": [
+   {
+    "n": "Recluta Eclipse",
+    "t": "Los santuarios… Quieren abrirlos a la fuerza, pero necesitan un Campeón. ¡Por eso te vigilan!"
+   }
+  ]
+ },
+ "6": {
+  "n": "Comandante Brea",
+  "nE": 5,
+  "dif": 3,
+  "mt": "mt7",
+  "pre": [
+   {
+    "n": "Comandante Brea",
+    "t": "Cada Digipoke que atrapas queda atado a ti. Nosotros los liberamos… para usarlos mejor."
+   },
+   {
+    "n": "Comandante Brea",
+    "t": "Vorak tenía razón: eres una molestia. ¡Aquí termina tu viaje!"
+   }
+  ],
+  "post": [
+   {
+    "n": "Comandante Brea",
+    "t": "No puede ser… Vorak te espera en la ruta 9. Ahí se decidirá todo."
+   }
+  ]
+ },
+ "8": {
+  "n": "Líder Vorak",
+  "nE": 6,
+  "dif": 5,
+  "boss": 1,
+  "pre": [
+   {
+    "n": "Líder Vorak",
+    "t": "Así que tú eres quien arruinó mis planes. Los sellos solo se abren ante un Campeón de la Liga."
+   },
+   {
+    "n": "Líder Vorak",
+    "t": "Por eso no te detendré. Llega a la cima, y entonces tomaré lo que hayas ganado."
+   },
+   {
+    "n": "Líder Vorak",
+    "t": "Pero antes… quiero medir tu fuerza."
+   }
+  ],
+  "post": [
+   {
+    "n": "Líder Vorak",
+    "t": "Hmph. Esta derrota es un préstamo."
+   },
+   {
+    "n": "Líder Vorak",
+    "t": "Cuando seas Campeón, volveremos por los legendarios. Más te vale estar listo."
+   }
+  ]
+ }
+}

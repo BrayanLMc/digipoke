@@ -34,6 +34,11 @@ jobs:
       - name: Importar el proyecto (muestra errores de los scripts)
         run: ./godot --headless --path . --import 2>&1 | tee import.log || true
 
+      - name: Pruebas de las reglas
+        id: pruebas
+        continue-on-error: true
+        run: ./godot --headless --path . --script tests/run_tests.gd 2>&1 | tee test.log; exit ${PIPESTATUS[0]}
+
       - name: Exportar a Windows
         run: |
           mkdir -p build/windows
@@ -54,6 +59,7 @@ jobs:
             build/windows/Digipoke-Windows.zip
             import.log
             export.log
+            test.log
 
       - name: Publicar en Releases (siempre la última versión)
         env:
@@ -64,3 +70,9 @@ jobs:
             --title "Digipoke - última versión" \
             --notes "Compilación automática del último cambio. Descomprime y abre Digipoke.exe." \
             --prerelease
+
+      - name: Marcar como fallido si fallaron las pruebas
+        if: steps.pruebas.outcome == 'failure'
+        run: |
+          echo "Las pruebas de reglas fallaron. Mira test.log."
+          exit 1

@@ -1,0 +1,92 @@
+[
+ {
+  "n": "Joven Tito",
+  "p": 1,
+  "h": "#4a2c18",
+  "r": "#3b82f6",
+  "l": "#334155",
+  "g": "gorra",
+  "f": "¡Mis Digipokes entrenan desde el amanecer!"
+ },
+ {
+  "n": "Campista Rosa",
+  "p": 0,
+  "h": "#c8402f",
+  "r": "#22a55a",
+  "l": "#7c5a38",
+  "g": "coletas",
+  "f": "¡Nadie cruza mi campamento sin pelear!"
+ },
+ {
+  "n": "Karateca Ryo",
+  "p": 2,
+  "h": "#17141f",
+  "r": "#f4f1e8",
+  "l": "#f4f1e8",
+  "g": "cinta",
+  "f": "¡Prepárate! ¡Mi disciplina es total!"
+ },
+ {
+  "n": "Científica Nora",
+  "p": 0,
+  "h": "#7c3aed",
+  "r": "#eef2ff",
+  "l": "#475569",
+  "g": "lentes",
+  "f": "Según mis cálculos, vas a perder."
+ },
+ {
+  "n": "Marinero Beto",
+  "p": 2,
+  "h": "#26202c",
+  "r": "#f8fafc",
+  "l": "#1e3a8a",
+  "g": "marino",
+  "f": "¡Al abordaje, grumete!"
+ },
+ {
+  "n": "Montañero Hugo",
+  "p": 2,
+  "h": "#6b3f23",
+  "r": "#b45309",
+  "l": "#44403c",
+  "g": "barba",
+  "f": "¡La montaña me hizo fuerte!"
+ },
+ {
+  "n": "Bailarina Lia",
+  "p": 1,
+  "h": "#e36fb0",
+  "r": "#ec4899",
+  "l": "#831843",
+  "g": "moño",
+  "f": "¡Sigue mi ritmo si puedes!"
+ },
+ {
+  "n": "Abuelo Sabino",
+  "p": 1,
+  "h": "#d4d4d8",
+  "r": "#7e6a4f",
+  "l": "#52525b",
+  "g": "sombrero",
+  "f": "La experiencia vale más que la prisa."
+ },
+ {
+  "n": "Ninja Kaede",
+  "p": 1,
+  "h": "#111827",
+  "r": "#312e81",
+  "l": "#1e1b4b",
+  "g": "mascara",
+  "f": "No me viste venir..."
+ },
+ {
+  "n": "As Valentina",
+  "p": 3,
+  "h": "#e8b84a",
+  "r": "#e5484d",
+  "l": "#111827",
+  "g": "capa",
+  "f": "Muéstrame tu mejor estrategia."
+ }
+]

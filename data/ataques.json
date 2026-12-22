@@ -1,0 +1,442 @@
+{
+ "normal0": {
+  "n": "Placaje",
+  "t": "normal",
+  "p": 1,
+  "c": 0,
+  "lv": 1
+ },
+ "normal1": {
+  "n": "Embestida",
+  "t": "normal",
+  "p": 1.35,
+  "c": 1,
+  "lv": 8
+ },
+ "normal2": {
+  "n": "Furia",
+  "t": "normal",
+  "p": 1.8,
+  "c": 2,
+  "lv": 24
+ },
+ "normal3": {
+  "n": "Mega Impacto",
+  "t": "normal",
+  "p": 2.5,
+  "c": 4,
+  "lv": 48
+ },
+ "fuego0": {
+  "n": "Ascuas",
+  "t": "fuego",
+  "p": 1.15,
+  "c": 1,
+  "lv": 1
+ },
+ "fuego1": {
+  "n": "Colmillo Ígneo",
+  "t": "fuego",
+  "p": 1.55,
+  "c": 2,
+  "lv": 15
+ },
+ "fuego2": {
+  "n": "Llamarada",
+  "t": "fuego",
+  "p": 2.1,
+  "c": 3,
+  "lv": 36
+ },
+ "fuego3": {
+  "n": "Supernova",
+  "t": "fuego",
+  "p": 3,
+  "c": 5,
+  "lv": 60
+ },
+ "agua0": {
+  "n": "Burbujas",
+  "t": "agua",
+  "p": 1.15,
+  "c": 1,
+  "lv": 1
+ },
+ "agua1": {
+  "n": "Pulso Marino",
+  "t": "agua",
+  "p": 1.55,
+  "c": 2,
+  "lv": 15
+ },
+ "agua2": {
+  "n": "Hidrocañón",
+  "t": "agua",
+  "p": 2.1,
+  "c": 3,
+  "lv": 36
+ },
+ "agua3": {
+  "n": "Maremoto",
+  "t": "agua",
+  "p": 3,
+  "c": 5,
+  "lv": 60
+ },
+ "planta0": {
+  "n": "Hojas Filo",
+  "t": "planta",
+  "p": 1.15,
+  "c": 1,
+  "lv": 1
+ },
+ "planta1": {
+  "n": "Látigo Verde",
+  "t": "planta",
+  "p": 1.55,
+  "c": 2,
+  "lv": 15
+ },
+ "planta2": {
+  "n": "Rayo Solar",
+  "t": "planta",
+  "p": 2.1,
+  "c": 3,
+  "lv": 36
+ },
+ "planta3": {
+  "n": "Furia Selvática",
+  "t": "planta",
+  "p": 3,
+  "c": 5,
+  "lv": 60
+ },
+ "rayo0": {
+  "n": "Chispa",
+  "t": "rayo",
+  "p": 1.15,
+  "c": 1,
+  "lv": 1
+ },
+ "rayo1": {
+  "n": "Colmillo Voltio",
+  "t": "rayo",
+  "p": 1.55,
+  "c": 2,
+  "lv": 15
+ },
+ "rayo2": {
+  "n": "Relámpago",
+  "t": "rayo",
+  "p": 2.1,
+  "c": 3,
+  "lv": 36
+ },
+ "rayo3": {
+  "n": "Tormenta Total",
+  "t": "rayo",
+  "p": 3,
+  "c": 5,
+  "lv": 60
+ },
+ "roca0": {
+  "n": "Lanzarrocas",
+  "t": "roca",
+  "p": 1.15,
+  "c": 1,
+  "lv": 1
+ },
+ "roca1": {
+  "n": "Avalancha",
+  "t": "roca",
+  "p": 1.55,
+  "c": 2,
+  "lv": 15
+ },
+ "roca2": {
+  "n": "Terremoto",
+  "t": "roca",
+  "p": 2.1,
+  "c": 3,
+  "lv": 36
+ },
+ "roca3": {
+  "n": "Meteorito",
+  "t": "roca",
+  "p": 3,
+  "c": 5,
+  "lv": 60
+ },
+ "hielo0": {
+  "n": "Escarcha",
+  "t": "hielo",
+  "p": 1.15,
+  "c": 1,
+  "lv": 1
+ },
+ "hielo1": {
+  "n": "Garra Gélida",
+  "t": "hielo",
+  "p": 1.55,
+  "c": 2,
+  "lv": 15
+ },
+ "hielo2": {
+  "n": "Ventisca",
+  "t": "hielo",
+  "p": 2.1,
+  "c": 3,
+  "lv": 36
+ },
+ "hielo3": {
+  "n": "Cero Absoluto",
+  "t": "hielo",
+  "p": 3,
+  "c": 5,
+  "lv": 60
+ },
+ "sombra0": {
+  "n": "Sombra",
+  "t": "sombra",
+  "p": 1.15,
+  "c": 1,
+  "lv": 1
+ },
+ "sombra1": {
+  "n": "Garra Oscura",
+  "t": "sombra",
+  "p": 1.55,
+  "c": 2,
+  "lv": 15
+ },
+ "sombra2": {
+  "n": "Pesadilla",
+  "t": "sombra",
+  "p": 2.1,
+  "c": 3,
+  "lv": 36
+ },
+ "sombra3": {
+  "n": "Eclipse",
+  "t": "sombra",
+  "p": 3,
+  "c": 5,
+  "lv": 60
+ },
+ "dragon0": {
+  "n": "Aliento",
+  "t": "dragon",
+  "p": 1.15,
+  "c": 1,
+  "lv": 1
+ },
+ "dragon1": {
+  "n": "Garra Dragón",
+  "t": "dragon",
+  "p": 1.55,
+  "c": 2,
+  "lv": 15
+ },
+ "dragon2": {
+  "n": "Cometa",
+  "t": "dragon",
+  "p": 2.1,
+  "c": 3,
+  "lv": 36
+ },
+ "dragon3": {
+  "n": "Cataclismo",
+  "t": "dragon",
+  "p": 3,
+  "c": 5,
+  "lv": 60
+ },
+ "drenar": {
+  "n": "Drenar",
+  "t": "sombra",
+  "p": 1.1,
+  "c": 2,
+  "lv": 20,
+  "dr": 1
+ },
+ "escudo": {
+  "n": "Defensa",
+  "t": "normal",
+  "p": 0,
+  "c": 0,
+  "lv": 5
+ },
+ "grito": {
+  "n": "Rugido",
+  "t": "normal",
+  "p": 0,
+  "c": 1,
+  "lv": 12,
+  "ef": "bajar"
+ },
+ "danza": {
+  "n": "Danza Guerrera",
+  "t": "normal",
+  "p": 0,
+  "c": 1,
+  "lv": 18,
+  "ef": "subir"
+ },
+ "rapido": {
+  "n": "Ataque Veloz",
+  "t": "normal",
+  "p": 0.95,
+  "c": 1,
+  "lv": 10,
+  "pri": 1
+ },
+ "coraza": {
+  "n": "Coraza",
+  "t": "normal",
+  "p": 0,
+  "c": 1,
+  "lv": 14,
+  "ef": "s",
+  "s": [
+   "def",
+   2,
+   1
+  ]
+ },
+ "mirada": {
+  "n": "Mirada Fiera",
+  "t": "normal",
+  "p": 0,
+  "c": 1,
+  "lv": 16,
+  "ef": "s",
+  "s": [
+   "def",
+   -1,
+   0
+  ]
+ },
+ "impulso": {
+  "n": "Impulso",
+  "t": "normal",
+  "p": 0,
+  "c": 1,
+  "lv": 22,
+  "ef": "s",
+  "s": [
+   "vel",
+   2,
+   1
+  ]
+ },
+ "telarana": {
+  "n": "Cortina de Hilo",
+  "t": "normal",
+  "p": 0,
+  "c": 1,
+  "lv": 26,
+  "ef": "s",
+  "s": [
+   "vel",
+   -1,
+   0
+  ]
+ },
+ "rafaga": {
+  "n": "Ráfaga",
+  "t": "normal",
+  "p": 0.62,
+  "c": 2,
+  "lv": 28,
+  "multi": 1
+ },
+ "respiro": {
+  "n": "Respiro",
+  "t": "normal",
+  "p": 0,
+  "c": 2,
+  "lv": 30,
+  "ef": "s",
+  "cura": 0.5
+ },
+ "filo": {
+  "n": "Doble Filo",
+  "t": "normal",
+  "p": 2.4,
+  "c": 3,
+  "lv": 34,
+  "rec": 0.25
+ },
+ "hiper": {
+  "n": "Hiperrayo",
+  "t": "normal",
+  "p": 3.5,
+  "c": 4,
+  "lv": 55,
+  "carga": 1
+ },
+ "mt1": {
+  "n": "Pulso Oscuro",
+  "t": "sombra",
+  "p": 1.75,
+  "c": 2,
+  "lv": 999,
+  "mt": 1
+ },
+ "mt2": {
+  "n": "Rayo Gélido",
+  "t": "hielo",
+  "p": 1.9,
+  "c": 3,
+  "lv": 999,
+  "mt": 1
+ },
+ "mt3": {
+  "n": "Bola Voltio",
+  "t": "rayo",
+  "p": 1.85,
+  "c": 3,
+  "lv": 999,
+  "mt": 1
+ },
+ "mt4": {
+  "n": "Lanzallamas",
+  "t": "fuego",
+  "p": 1.9,
+  "c": 3,
+  "lv": 999,
+  "mt": 1
+ },
+ "mt5": {
+  "n": "Surf",
+  "t": "agua",
+  "p": 1.9,
+  "c": 3,
+  "lv": 999,
+  "mt": 1
+ },
+ "mt6": {
+  "n": "Energibola",
+  "t": "planta",
+  "p": 1.85,
+  "c": 3,
+  "lv": 999,
+  "mt": 1
+ },
+ "mt7": {
+  "n": "Poder Pasado",
+  "t": "roca",
+  "p": 1.8,
+  "c": 3,
+  "lv": 999,
+  "mt": 1
+ },
+ "mt8": {
+  "n": "Pulso Dragón",
+  "t": "dragon",
+  "p": 1.95,
+  "c": 3,
+  "lv": 999,
+  "mt": 1
+ }
+}

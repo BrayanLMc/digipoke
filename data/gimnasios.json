@@ -1,0 +1,58 @@
+[
+ [
+  "Bruno",
+  "roca",
+  10,
+  2,
+  "Medalla Montaña"
+ ],
+ [
+  "Marina",
+  "agua",
+  18,
+  3,
+  "Medalla Marea"
+ ],
+ [
+  "Volta",
+  "rayo",
+  26,
+  3,
+  "Medalla Trueno"
+ ],
+ [
+  "Flora",
+  "planta",
+  35,
+  4,
+  "Medalla Raíz"
+ ],
+ [
+  "Ignacio",
+  "fuego",
+  45,
+  4,
+  "Medalla Brasa"
+ ],
+ [
+  "Nieves",
+  "hielo",
+  56,
+  5,
+  "Medalla Escarcha"
+ ],
+ [
+  "Morgana",
+  "sombra",
+  68,
+  5,
+  "Medalla Eclipse"
+ ],
+ [
+  "Drago",
+  "dragon",
+  80,
+  6,
+  "Medalla Dragón"
+ ]
+]
