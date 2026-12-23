@@ -43,6 +43,7 @@ func _init() -> void:
 	ok(Reglas.dano(21.0, 10.0, 1.0, 1.0, 100, true) == 7, "la protección divide el daño entre 3")
 	ok(Reglas.dano(1.0, 500.0, 1.0, 1.0, 100, false) == 5, "el daño mínimo es 5")
 
+	_pruebas_arte()
 	_pruebas_motor()
 	print("== %d pruebas, %d fallos ==" % [total, fallos])
 	quit(1 if fallos > 0 else 0)
@@ -133,3 +134,14 @@ func _pruebas_motor() -> void:
 	var ra: Dictionary = m1.usar_ataque(x1, y1, "normal1")
 	var rb: Dictionary = m2.usar_ataque(x2, y2, "normal1")
 	ok(int(ra["dano"]) == int(rb["dano"]), "misma semilla, mismo resultado")
+
+func _pruebas_arte() -> void:
+	ok(Arte._normalizar("Solarión") == "solarion", "nombres de archivo sin tildes")
+	ok(Arte._normalizar("Reina Abismal") == "reina_abismal", "nombres con espacios")
+	ok(Arte._normalizar("Lich Calavex") == "lich_calavex", "nombres con dos palabras")
+	var prompts: Array = Datos.cargar("arte_prompts")
+	ok(prompts.size() == 128, "hay 128 prompts de arte")
+	var unicos: Dictionary = {}
+	for p in prompts:
+		unicos[str(p["archivo"])] = true
+	ok(unicos.size() == 128, "los 128 nombres de archivo son distintos")
