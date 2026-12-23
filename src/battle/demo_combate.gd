@@ -91,8 +91,8 @@ func _ready() -> void:
 	add_child(part)
 
 	# Rival (de frente, lejos) y jugador (más cerca)
-	_sprite("res://art/digipokes/volcanrex.png", Vector3(5.2, 0.12, -7.0), 4.2, false)
-	_sprite("res://art/digipokes/flamarok.png", Vector3(-3.4, 0.12, 2.5), 3.4, true)
+	_sprite("res://art/digipokes/volcanrex.png", Vector3(5.2, 0.12, -7.0), 4.2, true)
+	_sprite("res://art/digipokes/flamarok.png", Vector3(-3.4, 0.12, 2.5), 3.4, false)
 
 	cam = Camera3D.new()
 	cam.fov = 38.0
@@ -102,9 +102,9 @@ func _ready() -> void:
 	add_child(cam)
 	var atr: CameraAttributesPractical = CameraAttributesPractical.new()
 	atr.dof_blur_far_enabled = true
-	atr.dof_blur_far_distance = 16.0
-	atr.dof_blur_far_transition = 14.0
-	atr.dof_blur_amount = 0.08
+	atr.dof_blur_far_distance = 26.0
+	atr.dof_blur_far_transition = 20.0
+	atr.dof_blur_amount = 0.04
 	cam.attributes = atr
 
 func _plataforma(pos: Vector3, radio: float, color: Color) -> void:
