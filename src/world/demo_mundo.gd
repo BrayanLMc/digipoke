@@ -50,11 +50,11 @@ func _entorno() -> void:
 	entorno.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
 	entorno.tonemap_mode = Environment.TONE_MAPPER_FILMIC
 	entorno.glow_enabled = true
-	entorno.glow_intensity = 0.6
-	entorno.glow_bloom = 0.05
+	entorno.glow_intensity = 0.35
+	entorno.glow_bloom = 0.0
 	entorno.fog_enabled = true
 	entorno.fog_light_color = Color("#dbeaff")
-	entorno.fog_density = 0.006
+	entorno.fog_density = 0.0015
 	entorno.adjustment_enabled = true
 	entorno.adjustment_saturation = 1.18
 	entorno.adjustment_contrast = 1.06
@@ -64,6 +64,7 @@ func _entorno() -> void:
 	sol = DirectionalLight3D.new()
 	sol.rotation_degrees = Vector3(-52, -38, 0)
 	sol.shadow_enabled = true
+	sol.light_energy = 0.85
 	sol.directional_shadow_max_distance = 80.0
 	add_child(sol)
 
@@ -247,8 +248,8 @@ func _hora(t: float) -> void:
 	var tops: Array = [Color("#4f86d6"), Color("#6a5aa8"), Color("#0c1230")]
 	var hors: Array = [Color("#cfe6ff"), Color("#ffb070"), Color("#2a3a70")]
 	var sols: Array = [Color("#fff1d8"), Color("#ffa860"), Color("#6a7fd0")]
-	var ener: Array = [1.25, 1.0, 0.35]
-	var amb: Array = [0.9, 0.7, 0.55]
+	var ener: Array = [0.85, 0.8, 0.3]
+	var amb: Array = [0.4, 0.35, 0.4]
 	var rots: Array = [-52.0, -14.0, -40.0]
 	var i0: int = int(floor(t))
 	var i1: int = mini(i0 + 1, 2)

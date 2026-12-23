@@ -40,7 +40,12 @@ jobs:
           mkdir -p build/capturas
           for esc in $(cat tools/escenas_captura.txt); do
             nombre=$(basename "$esc" .tscn)
-            xvfb-run -a -s "-screen 0 1280x720x24" ./godot --path . --rendering-method gl_compatibility --rendering-driver opengl3 --script tools/captura.gd -- "$esc" "build/capturas/$nombre" 2>&1 | tee -a capturas.log
+            # Primero con el mismo motor que el juego final (Forward+ sobre Vulkan por software)
+            xvfb-run -a -s "-screen 0 1280x720x24" ./godot --path . --rendering-method forward_plus --rendering-driver vulkan --script tools/captura.gd -- "$esc" "build/capturas/$nombre" 2>&1 | tee -a capturas.log
+            if [ -z "$(ls build/capturas/$nombre/*.png 2>/dev/null)" ]; then
+              echo "Vulkan no disponible, usando OpenGL (compatibilidad)" | tee -a capturas.log
+              xvfb-run -a -s "-screen 0 1280x720x24" ./godot --path . --rendering-method gl_compatibility --rendering-driver opengl3 --script tools/captura.gd -- "$esc" "build/capturas/$nombre" 2>&1 | tee -a capturas.log
+            fi
           done
           ls -R build/capturas || true
 

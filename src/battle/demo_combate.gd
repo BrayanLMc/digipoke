@@ -25,15 +25,15 @@ func _ready() -> void:
 	env.background_mode = Environment.BG_SKY
 	env.sky = sky
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
-	env.ambient_light_energy = 0.8
+	env.ambient_light_energy = 0.4
 	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
 	env.glow_enabled = true
-	env.glow_intensity = 0.7
+	env.glow_intensity = 0.3
 	env.adjustment_enabled = true
 	env.adjustment_saturation = 1.2
 	env.fog_enabled = true
 	env.fog_light_color = Color("#ffe2bd")
-	env.fog_density = 0.01
+	env.fog_density = 0.003
 	var we: WorldEnvironment = WorldEnvironment.new()
 	we.environment = env
 	add_child(we)
@@ -41,7 +41,7 @@ func _ready() -> void:
 	var sol: DirectionalLight3D = DirectionalLight3D.new()
 	sol.rotation_degrees = Vector3(-35, -50, 0)
 	sol.light_color = Color("#ffe0b0")
-	sol.light_energy = 1.3
+	sol.light_energy = 0.9
 	sol.shadow_enabled = true
 	add_child(sol)
 
