@@ -173,7 +173,7 @@ func _foco_para(p: Vector3) -> Vector3:
 	return Vector3(fx, 0.3, fz)
 
 func _poner_camara() -> void:
-	var off: Vector3 = Vector3(0, 6.5, 5.2) if mapa.interior else Vector3(0, 9.0, 7.0)
+	var off: Vector3 = Vector3(0, 6.5, 5.2) if mapa.interior else Vector3(0, 10.0, 7.6)
 	cam.position = foco + off
 	cam.look_at(foco, Vector3.UP)
 

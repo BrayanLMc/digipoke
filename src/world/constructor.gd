@@ -87,6 +87,7 @@ func malla() -> ArrayMesh:
 static func material_vertices(rugoso: float = 0.92) -> StandardMaterial3D:
 	var m: StandardMaterial3D = StandardMaterial3D.new()
 	m.vertex_color_use_as_albedo = true
+	m.vertex_color_is_srgb = true
 	m.roughness = rugoso
 	m.cull_mode = BaseMaterial3D.CULL_DISABLED
 	return m
