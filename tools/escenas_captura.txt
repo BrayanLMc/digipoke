@@ -1,3 +1,4 @@
 res://scenes/boot.tscn
 res://scenes/demo_mundo.tscn
 res://scenes/demo_combate.tscn
+res://scenes/juego.tscn
