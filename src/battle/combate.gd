@@ -24,8 +24,8 @@ var inventario: Dictionary = {}
 
 var spr_j: Sprite3D
 var spr_r: Sprite3D
-var base_j: Vector3 = Vector3(-3.4, 0.12, 2.5)
-var base_r: Vector3 = Vector3(5.2, 0.12, -7.0)
+var base_j: Vector3 = Vector3(-4.6, 0.12, 3.4)
+var base_r: Vector3 = Vector3(5.6, 0.12, -5.5)
 var barra_j: ProgressBar
 var barra_r: ProgressBar
 var etq_j: Label
@@ -116,7 +116,7 @@ func _escenario() -> void:
 	cam.position = Vector3(-8.2, 3.2, 11.0)
 	cam.current = true
 	add_child(cam)
-	cam.look_at_from_position(cam.position, Vector3(1.4, 1.6, -2.0), Vector3.UP)
+	cam.look_at_from_position(cam.position, Vector3(2.6, 1.5, -1.6), Vector3.UP)
 
 func _plataforma(pos: Vector3, radio: float, color: Color) -> void:
 	var base: MeshInstance3D = MeshInstance3D.new()

@@ -57,8 +57,8 @@ static func provisional(id: int, forma: int) -> Texture2D:
 	var claro: Color = Color(str(par[2]))
 	var img: Image = Image.create(512, 512, false, Image.FORMAT_RGBA8)
 	img.fill(Color(0, 0, 0, 0))
-	var rx: float = 130.0 + 26.0 * float(forma)
-	var ry: float = 118.0 + 30.0 * float(forma)
+	var rx: float = 170.0 + 22.0 * float(forma)
+	var ry: float = 150.0 + 28.0 * float(forma)
 	var cx: float = 256.0
 	var cy: float = 512.0 - ry - 24.0
 	for y in range(int(cy - ry) - 4, int(cy + ry) + 4):
