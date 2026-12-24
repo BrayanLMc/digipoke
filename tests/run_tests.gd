@@ -45,6 +45,7 @@ func _init() -> void:
 
 	_pruebas_arte()
 	_pruebas_motor()
+	_pruebas_mundo()
 	print("== %d pruebas, %d fallos ==" % [total, fallos])
 	quit(1 if fallos > 0 else 0)
 
@@ -145,3 +146,105 @@ func _pruebas_arte() -> void:
 	for p in prompts:
 		unicos[str(p["archivo"])] = true
 	ok(unicos.size() == 128, "los 128 nombres de archivo son distintos")
+
+func _alcanzables(m: Mapa, ini: Vector2i) -> Dictionary:
+	var vistos: Dictionary = {}
+	var cola: Array[Vector2i] = [ini]
+	vistos[ini] = true
+	while not cola.is_empty():
+		var c: Vector2i = cola.pop_back()
+		for d in [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]:
+			var n: Vector2i = c + d
+			if vistos.has(n) or not m.dentro(n.x, n.y):
+				continue
+			if m.solido(n.x, n.y) and m.salida_en(n.x, n.y).is_empty():
+				continue
+			vistos[n] = true
+			if not m.salida_en(n.x, n.y).is_empty():
+				continue   # las puertas son el final del camino
+			cola.append(n)
+	return vistos
+
+func _pruebas_mundo() -> void:
+	var indice: Dictionary = Datos.cargar("mapas_indice")
+	ok(indice.size() == 225, "hay 225 mapas en el índice")
+	var dims_mal: int = 0
+	var destinos_mal: int = 0
+	var llegadas_mal: int = 0
+	var puertas_mal: int = 0
+	var frentes_mal: int = 0
+	var inalcanzables: int = 0
+	var vacios: int = 0
+	for id in indice:
+		var m: Mapa = Mapa.cargar(str(id))
+		if m == null:
+			vacios += 1
+			continue
+		if m.filas.size() != m.h:
+			dims_mal += 1
+		for f in m.filas:
+			if f.length() != m.w:
+				dims_mal += 1
+				break
+		for k in m.salidas:
+			if not Mapa.existe(str(m.salidas[k]["a"])):
+				destinos_mal += 1
+		for o in m.llegada:
+			var l: Array = m.llegada[o]
+			if m.solido(int(l[0]), int(l[1])):
+				llegadas_mal += 1
+		for i in m.casas.size():
+			var c: Array = m.casas[i]
+			var px: int = int(c[0]) + (int(c[2]) >> 1)
+			var py: int = int(c[1]) + int(c[3]) - 1
+			if m.casa_en_puerta(px, py) != i:
+				puertas_mal += 1
+			if not m.frente.has(str(i)):
+				frentes_mal += 1
+				continue
+			var fr: Array = m.frente[str(i)]
+			if int(fr[0]) != px or int(fr[1]) != py + 1 or m.solido(px, py + 1):
+				frentes_mal += 1
+			if not Mapa.existe("i:%s:%d" % [m.id, i]):
+				puertas_mal += 1
+		# Desde la primera llegada se llega a las demás y a todas las puertas de casa
+		if m.llegada.size() > 0 and not m.interior:
+			var l0: Array = m.llegada.values()[0]
+			var ok_set: Dictionary = _alcanzables(m, Vector2i(int(l0[0]), int(l0[1])))
+			for o in m.llegada:
+				var l2: Array = m.llegada[o]
+				if not ok_set.has(Vector2i(int(l2[0]), int(l2[1]))):
+					inalcanzables += 1
+			for i in m.casas.size():
+				if m.frente.has(str(i)):
+					var f2: Array = m.frente[str(i)]
+					if not ok_set.has(Vector2i(int(f2[0]), int(f2[1]))):
+						inalcanzables += 1
+	ok(vacios == 0, "los 225 mapas cargan")
+	ok(dims_mal == 0, "todos los mapas miden w x h")
+	ok(destinos_mal == 0, "todas las puertas llevan a un mapa que existe")
+	ok(llegadas_mal == 0, "las casillas de llegada son pisables")
+	ok(puertas_mal == 0, "cada casa tiene su puerta y su interior")
+	ok(frentes_mal == 0, "la casilla frente a cada puerta es pisable")
+	print("   (inalcanzables: %d)" % inalcanzables)
+	ok(inalcanzables == 0, "desde la entrada se llega a cada llegada y a cada puerta")
+	# Pueblo inicial
+	var p: Mapa = Mapa.cargar("p")
+	ok(p.w == 46 and p.h == 32, "el pueblo inicial mide 46x32")
+	ok(p.solido(0, 0) and not p.solido(5, 11), "bordes sólidos y la puerta de casa tiene paso delante")
+	ok(p.casa_en_puerta(5, 10) == 0, "la puerta de la casa 0 está en (5,10)")
+	ok(Tiles.es_hierba_alta("\"") and not Tiles.solido(";", false) and Tiles.solido("A", false), "leyenda de tiles")
+	# Guardado
+	Partida.nueva()
+	Partida.mapa = "c4"
+	Partida.x = 7
+	Partida.y = 9
+	Partida.dar("bola", 4)
+	Partida.marcar("c4/a")
+	ok(Partida.guardar("user://prueba_partida.json"), "se guarda la partida")
+	Partida.nueva()
+	ok(Partida.cargar("user://prueba_partida.json"), "se carga la partida")
+	ok(Partida.mapa == "c4" and Partida.x == 7 and int(Partida.inventario["bola"]) == 14 and Partida.hecho("c4/a"), "la partida conserva lugar, objetos y sucesos")
+	Partida.nueva()
+	var dl: Dictionary = Datos.cargar("dialogos")
+	ok(dl.has("generico") and dl.has("mama") and dl.has("enfermera"), "hay diálogos por rol")

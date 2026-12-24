@@ -1,0 +1,23 @@
+{
+ "familia": ["¡Cuídate mucho ahí fuera!", "Tu aventura va a ser increíble. ¡Descansa antes de partir!", "Siempre hay un plato caliente esperándote en casa.", "Los Digipokes también necesitan dormir, ¿sabías?"],
+ "nino": ["¡Cuando sea grande tendré el equipo más fuerte!", "Me dijeron que en la hierba alta viven Digipokes raros.", "¿Quieres ver mi Digipoke? ...Se escapó. Otra vez.", "¡Corre, corre, corre!"],
+ "guia": ["Los caminos conectan los pueblos. Las medallas abren las rutas más lejanas.", "En la hierba alta aparecen Digipokes salvajes. Lleva Esferas.", "Si tu equipo se cansa, el Centro Digipoke lo cura gratis."],
+ "cliente": ["Estoy esperando mi turno.", "¡Qué cola! Pero valdrá la pena.", "Dicen que la tienda renueva su inventario cada semana."],
+ "cientifico": ["Los Digipokes evolucionan al subir de nivel. Fascinante.", "Cada tipo tiene fortalezas y debilidades. Observa los colores del combate.", "Mi teoría: hay formas que nadie ha visto todavía."],
+ "viajero": ["Vengo de muy lejos. Cada ciudad tiene su música.", "Cruzar el puente da buena suerte.", "He visto un Digipoke legendario... o eso creo."],
+ "guardia": ["Nadie pasa sin la medalla necesaria.", "Mantente alerta: la zona está vigilada.", "Circulen, por favor."],
+ "entrenadora": ["¡Entrenar sin descanso es mi lema!", "Me gustaría un combate, pero hoy estoy ocupada."],
+ "enfermera": ["¡Bienvenido al Centro Digipoke! Voy a curar a tu equipo.", "Tu equipo está como nuevo."],
+ "tendero": ["¡Bienvenido! Tengo Pociones y Esferas a buen precio.", "Gracias por venir. ¡Vuelve pronto!"],
+ "coleccionista": ["Colecciono de todo. Hasta piedras redondas.", "¿Tienes alguna rareza? Yo busco la que me falta."],
+ "sabio": ["Los santuarios guardan a los legendarios. Solo los dignos entran.", "Cada medalla es una promesa cumplida.", "Escucha: a veces el viento habla."],
+ "pescador": ["El agua esconde buenos Digipokes.", "Paciencia: pescar es un arte, no una carrera."],
+ "viejo": ["En mis tiempos solo había tres Digipokes. Ahora, mira.", "Camina despacio, el mundo es grande."],
+ "acertijo": ["Para abrir el camino resuelve el acertijo de la sala.", "Mira bien los símbolos. Todo tiene un orden."],
+ "guardian": ["Soy guardián de este lugar. Muestra tu valor.", "Solo quien ha ganado muchas batallas puede pasar."],
+ "cuidador": ["Cuido de los Digipokes de otros entrenadores.", "¡Aquí se crían con cariño!"],
+ "profe": ["Elige bien a tu compañero: será tu amigo de aventuras.", "Estoy investigando cómo evolucionan. ¡Pronto lo sabré!"],
+ "mama": ["Hijo, ven. Déjame curar a tu equipo.", "¡Qué orgullosa estoy de ti!"],
+ "rival": ["Nos veremos pronto. Y no pienso perder."],
+ "generico": ["¡Hola, viajero!", "Hoy hace un día precioso.", "Los Digipokes de esta zona son muy tranquilos.", "¿Has probado la hierba alta? Cuidado con lo que sale."]
+}

@@ -1,0 +1,1352 @@
+{
+ "p": {
+  "archivo": "p",
+  "nombre": "🏡 Pueblo Amanecer",
+  "w": 46,
+  "h": 32
+ },
+ "i:p:0": {
+  "archivo": "i_p_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:p:1": {
+  "archivo": "i_p_1",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:p:2": {
+  "archivo": "i_p_2",
+  "nombre": "🔬 Laboratorio",
+  "w": 14,
+  "h": 10
+ },
+ "i:p:3": {
+  "archivo": "i_p_3",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:p:4": {
+  "archivo": "i_p_4",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:p:5": {
+  "archivo": "i_p_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:p:6": {
+  "archivo": "i_p_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:p:7": {
+  "archivo": "i_p_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:p:8": {
+  "archivo": "i_p_8",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:p:9": {
+  "archivo": "i_p_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:p:10": {
+  "archivo": "i_p_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:p:11": {
+  "archivo": "i_p_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "r0": {
+  "archivo": "r0",
+  "nombre": "🛤️ Ruta 1 · Pradera Inicial",
+  "w": 48,
+  "h": 26
+ },
+ "i:r0:0": {
+  "archivo": "i_r0_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s0": {
+  "archivo": "s0",
+  "nombre": "🌿 Mirador del Alba",
+  "w": 32,
+  "h": 26
+ },
+ "i:s0:0": {
+  "archivo": "i_s0_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c0": {
+  "archivo": "c0",
+  "nombre": "🏙️ Villa Guijarro",
+  "w": 56,
+  "h": 38
+ },
+ "i:c0:0": {
+  "archivo": "i_c0_0",
+  "nombre": "🏛️ Gimnasio de Villa Guijarro",
+  "w": 16,
+  "h": 26
+ },
+ "i:c0:1": {
+  "archivo": "i_c0_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c0:2": {
+  "archivo": "i_c0_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:3": {
+  "archivo": "i_c0_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c0:4": {
+  "archivo": "i_c0_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:5": {
+  "archivo": "i_c0_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:6": {
+  "archivo": "i_c0_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:7": {
+  "archivo": "i_c0_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:8": {
+  "archivo": "i_c0_8",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:9": {
+  "archivo": "i_c0_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:10": {
+  "archivo": "i_c0_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:11": {
+  "archivo": "i_c0_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:12": {
+  "archivo": "i_c0_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c0:13": {
+  "archivo": "i_c0_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u0": {
+  "archivo": "u0",
+  "nombre": "🕳️ Cueva de Pradera",
+  "w": 32,
+  "h": 22
+ },
+ "r1": {
+  "archivo": "r1",
+  "nombre": "🛤️ Ruta 2 · Bosque Susurro",
+  "w": 48,
+  "h": 26
+ },
+ "i:r1:0": {
+  "archivo": "i_r1_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:r1:1": {
+  "archivo": "i_r1_1",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s1": {
+  "archivo": "s1",
+  "nombre": "🌿 Claro Secreto",
+  "w": 32,
+  "h": 26
+ },
+ "i:s1:0": {
+  "archivo": "i_s1_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c1": {
+  "archivo": "c1",
+  "nombre": "🏙️ Puerto Marea",
+  "w": 56,
+  "h": 38
+ },
+ "i:c1:0": {
+  "archivo": "i_c1_0",
+  "nombre": "🏛️ Gimnasio de Puerto Marea",
+  "w": 16,
+  "h": 26
+ },
+ "i:c1:1": {
+  "archivo": "i_c1_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c1:2": {
+  "archivo": "i_c1_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:3": {
+  "archivo": "i_c1_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c1:4": {
+  "archivo": "i_c1_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:5": {
+  "archivo": "i_c1_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:6": {
+  "archivo": "i_c1_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:7": {
+  "archivo": "i_c1_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:8": {
+  "archivo": "i_c1_8",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:9": {
+  "archivo": "i_c1_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:10": {
+  "archivo": "i_c1_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:11": {
+  "archivo": "i_c1_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:12": {
+  "archivo": "i_c1_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c1:13": {
+  "archivo": "i_c1_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u1": {
+  "archivo": "u1",
+  "nombre": "🕳️ Cueva de Bosque",
+  "w": 32,
+  "h": 22
+ },
+ "r2": {
+  "archivo": "r2",
+  "nombre": "🛤️ Ruta 3 · Costa Coral",
+  "w": 48,
+  "h": 26
+ },
+ "i:r2:0": {
+  "archivo": "i_r2_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s2": {
+  "archivo": "s2",
+  "nombre": "🌿 Cala Escondida",
+  "w": 32,
+  "h": 26
+ },
+ "i:s2:0": {
+  "archivo": "i_s2_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c2": {
+  "archivo": "c2",
+  "nombre": "🏙️ Ciudad Voltaje",
+  "w": 56,
+  "h": 38
+ },
+ "i:c2:0": {
+  "archivo": "i_c2_0",
+  "nombre": "🏛️ Gimnasio de Ciudad Voltaje",
+  "w": 16,
+  "h": 26
+ },
+ "i:c2:1": {
+  "archivo": "i_c2_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c2:2": {
+  "archivo": "i_c2_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c2:3": {
+  "archivo": "i_c2_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c2:4": {
+  "archivo": "i_c2_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c2:5": {
+  "archivo": "i_c2_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c2:6": {
+  "archivo": "i_c2_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c2:7": {
+  "archivo": "i_c2_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c2:8": {
+  "archivo": "i_c2_8",
+  "nombre": "🥚 Guardería",
+  "w": 12,
+  "h": 9
+ },
+ "i:c2:9": {
+  "archivo": "i_c2_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c2:10": {
+  "archivo": "i_c2_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c2:11": {
+  "archivo": "i_c2_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c2:12": {
+  "archivo": "i_c2_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c2:13": {
+  "archivo": "i_c2_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u2": {
+  "archivo": "u2",
+  "nombre": "🕳️ Cueva de Costa",
+  "w": 32,
+  "h": 22
+ },
+ "r3": {
+  "archivo": "r3",
+  "nombre": "🛤️ Ruta 4 · Cueva Rocosa",
+  "w": 42,
+  "h": 36
+ },
+ "i:r3:0": {
+  "archivo": "i_r3_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:r3:1": {
+  "archivo": "i_r3_1",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s3": {
+  "archivo": "s3",
+  "nombre": "🌿 Mina Olvidada",
+  "w": 32,
+  "h": 26
+ },
+ "i:s3:0": {
+  "archivo": "i_s3_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c3": {
+  "archivo": "c3",
+  "nombre": "🏙️ Arboleda",
+  "w": 56,
+  "h": 38
+ },
+ "i:c3:0": {
+  "archivo": "i_c3_0",
+  "nombre": "🏛️ Gimnasio de Arboleda",
+  "w": 16,
+  "h": 26
+ },
+ "i:c3:1": {
+  "archivo": "i_c3_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c3:2": {
+  "archivo": "i_c3_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:3": {
+  "archivo": "i_c3_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c3:4": {
+  "archivo": "i_c3_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:5": {
+  "archivo": "i_c3_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:6": {
+  "archivo": "i_c3_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:7": {
+  "archivo": "i_c3_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:8": {
+  "archivo": "i_c3_8",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:9": {
+  "archivo": "i_c3_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:10": {
+  "archivo": "i_c3_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:11": {
+  "archivo": "i_c3_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:12": {
+  "archivo": "i_c3_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c3:13": {
+  "archivo": "i_c3_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u3": {
+  "archivo": "u3",
+  "nombre": "🕳️ Cueva de Cantera",
+  "w": 32,
+  "h": 22
+ },
+ "r4": {
+  "archivo": "r4",
+  "nombre": "🛤️ Ruta 5 · Central Voltaica",
+  "w": 30,
+  "h": 46
+ },
+ "i:r4:0": {
+  "archivo": "i_r4_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:r4:1": {
+  "archivo": "i_r4_1",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s4": {
+  "archivo": "s4",
+  "nombre": "🌿 Parque Eléctrico",
+  "w": 32,
+  "h": 26
+ },
+ "i:s4:0": {
+  "archivo": "i_s4_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c4": {
+  "archivo": "c4",
+  "nombre": "🏙️ Pueblo Brasa",
+  "w": 56,
+  "h": 38
+ },
+ "i:c4:0": {
+  "archivo": "i_c4_0",
+  "nombre": "🏛️ Gimnasio de Pueblo Brasa",
+  "w": 16,
+  "h": 26
+ },
+ "i:c4:1": {
+  "archivo": "i_c4_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c4:2": {
+  "archivo": "i_c4_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:3": {
+  "archivo": "i_c4_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c4:4": {
+  "archivo": "i_c4_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:5": {
+  "archivo": "i_c4_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:6": {
+  "archivo": "i_c4_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:7": {
+  "archivo": "i_c4_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:8": {
+  "archivo": "i_c4_8",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:9": {
+  "archivo": "i_c4_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:10": {
+  "archivo": "i_c4_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:11": {
+  "archivo": "i_c4_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:12": {
+  "archivo": "i_c4_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c4:13": {
+  "archivo": "i_c4_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u4": {
+  "archivo": "u4",
+  "nombre": "🕳️ Cueva de Central",
+  "w": 32,
+  "h": 22
+ },
+ "r5": {
+  "archivo": "r5",
+  "nombre": "🛤️ Ruta 6 · Volcán Rojo",
+  "w": 48,
+  "h": 26
+ },
+ "i:r5:0": {
+  "archivo": "i_r5_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:r5:1": {
+  "archivo": "i_r5_1",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:r5:2": {
+  "archivo": "i_r5_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s5": {
+  "archivo": "s5",
+  "nombre": "🌿 Cráter Oculto",
+  "w": 32,
+  "h": 26
+ },
+ "i:s5:0": {
+  "archivo": "i_s5_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c5": {
+  "archivo": "c5",
+  "nombre": "🏙️ Ciudad Escarcha",
+  "w": 56,
+  "h": 38
+ },
+ "i:c5:0": {
+  "archivo": "i_c5_0",
+  "nombre": "🏛️ Gimnasio de Ciudad Escarcha",
+  "w": 16,
+  "h": 26
+ },
+ "i:c5:1": {
+  "archivo": "i_c5_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c5:2": {
+  "archivo": "i_c5_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c5:3": {
+  "archivo": "i_c5_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c5:4": {
+  "archivo": "i_c5_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c5:5": {
+  "archivo": "i_c5_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c5:6": {
+  "archivo": "i_c5_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c5:7": {
+  "archivo": "i_c5_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c5:8": {
+  "archivo": "i_c5_8",
+  "nombre": "🥚 Guardería",
+  "w": 12,
+  "h": 9
+ },
+ "i:c5:9": {
+  "archivo": "i_c5_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c5:10": {
+  "archivo": "i_c5_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c5:11": {
+  "archivo": "i_c5_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c5:12": {
+  "archivo": "i_c5_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c5:13": {
+  "archivo": "i_c5_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u5": {
+  "archivo": "u5",
+  "nombre": "🕳️ Cueva de Volcán",
+  "w": 32,
+  "h": 22
+ },
+ "r6": {
+  "archivo": "r6",
+  "nombre": "🛤️ Ruta 7 · Cumbre Helada",
+  "w": 48,
+  "h": 26
+ },
+ "i:r6:0": {
+  "archivo": "i_r6_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:r6:1": {
+  "archivo": "i_r6_1",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s6": {
+  "archivo": "s6",
+  "nombre": "🌿 Valle Nevado",
+  "w": 32,
+  "h": 26
+ },
+ "i:s6:0": {
+  "archivo": "i_s6_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c6": {
+  "archivo": "c6",
+  "nombre": "🏙️ Villa Eclipse",
+  "w": 56,
+  "h": 38
+ },
+ "i:c6:0": {
+  "archivo": "i_c6_0",
+  "nombre": "🏛️ Gimnasio de Villa Eclipse",
+  "w": 16,
+  "h": 26
+ },
+ "i:c6:1": {
+  "archivo": "i_c6_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c6:2": {
+  "archivo": "i_c6_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:3": {
+  "archivo": "i_c6_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c6:4": {
+  "archivo": "i_c6_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:5": {
+  "archivo": "i_c6_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:6": {
+  "archivo": "i_c6_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:7": {
+  "archivo": "i_c6_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:8": {
+  "archivo": "i_c6_8",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:9": {
+  "archivo": "i_c6_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:10": {
+  "archivo": "i_c6_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:11": {
+  "archivo": "i_c6_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:12": {
+  "archivo": "i_c6_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c6:13": {
+  "archivo": "i_c6_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u6": {
+  "archivo": "u6",
+  "nombre": "🕳️ Cueva de Cumbre",
+  "w": 32,
+  "h": 22
+ },
+ "r7": {
+  "archivo": "r7",
+  "nombre": "🛤️ Ruta 8 · Ruinas Sombrías",
+  "w": 48,
+  "h": 26
+ },
+ "i:r7:0": {
+  "archivo": "i_r7_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:r7:1": {
+  "archivo": "i_r7_1",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:r7:2": {
+  "archivo": "i_r7_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s7": {
+  "archivo": "s7",
+  "nombre": "🌿 Jardín Fantasma",
+  "w": 32,
+  "h": 26
+ },
+ "i:s7:0": {
+  "archivo": "i_s7_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c7": {
+  "archivo": "c7",
+  "nombre": "🏙️ Ciudad Dragón",
+  "w": 56,
+  "h": 38
+ },
+ "i:c7:0": {
+  "archivo": "i_c7_0",
+  "nombre": "🏛️ Gimnasio de Ciudad Dragón",
+  "w": 16,
+  "h": 26
+ },
+ "i:c7:1": {
+  "archivo": "i_c7_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c7:2": {
+  "archivo": "i_c7_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:3": {
+  "archivo": "i_c7_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c7:4": {
+  "archivo": "i_c7_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:5": {
+  "archivo": "i_c7_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:6": {
+  "archivo": "i_c7_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:7": {
+  "archivo": "i_c7_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:8": {
+  "archivo": "i_c7_8",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:9": {
+  "archivo": "i_c7_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:10": {
+  "archivo": "i_c7_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:11": {
+  "archivo": "i_c7_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:12": {
+  "archivo": "i_c7_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c7:13": {
+  "archivo": "i_c7_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u7": {
+  "archivo": "u7",
+  "nombre": "🕳️ Cueva de Ruinas",
+  "w": 32,
+  "h": 22
+ },
+ "r8": {
+  "archivo": "r8",
+  "nombre": "🛤️ Ruta 9 · Cielo Dragón",
+  "w": 42,
+  "h": 36
+ },
+ "i:r8:0": {
+  "archivo": "i_r8_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s8": {
+  "archivo": "s8",
+  "nombre": "🌿 Isla Flotante",
+  "w": 32,
+  "h": 26
+ },
+ "i:s8:0": {
+  "archivo": "i_s8_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c8": {
+  "archivo": "c8",
+  "nombre": "🏙️ Meseta Campeón",
+  "w": 56,
+  "h": 38
+ },
+ "i:c8:0": {
+  "archivo": "i_c8_0",
+  "nombre": "🏆 Palacio de la Liga",
+  "w": 14,
+  "h": 10
+ },
+ "i:c8:1": {
+  "archivo": "i_c8_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c8:2": {
+  "archivo": "i_c8_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:3": {
+  "archivo": "i_c8_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c8:4": {
+  "archivo": "i_c8_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:5": {
+  "archivo": "i_c8_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:6": {
+  "archivo": "i_c8_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:7": {
+  "archivo": "i_c8_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:8": {
+  "archivo": "i_c8_8",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:9": {
+  "archivo": "i_c8_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:10": {
+  "archivo": "i_c8_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:11": {
+  "archivo": "i_c8_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:12": {
+  "archivo": "i_c8_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c8:13": {
+  "archivo": "i_c8_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u8": {
+  "archivo": "u8",
+  "nombre": "🕳️ Cueva de Cielo",
+  "w": 32,
+  "h": 22
+ },
+ "r9": {
+  "archivo": "r9",
+  "nombre": "🛤️ Ruta 10 · Núcleo Digital",
+  "w": 48,
+  "h": 26
+ },
+ "i:r9:0": {
+  "archivo": "i_r9_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:r9:1": {
+  "archivo": "i_r9_1",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "s9": {
+  "archivo": "s9",
+  "nombre": "🌿 Sótano de Datos",
+  "w": 32,
+  "h": 26
+ },
+ "i:s9:0": {
+  "archivo": "i_s9_0",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "c9": {
+  "archivo": "c9",
+  "nombre": "🏙️ Nexo Central",
+  "w": 56,
+  "h": 38
+ },
+ "i:c9:0": {
+  "archivo": "i_c9_0",
+  "nombre": "🗼 Torre de Batalla",
+  "w": 14,
+  "h": 10
+ },
+ "i:c9:1": {
+  "archivo": "i_c9_1",
+  "nombre": "➕ Centro Digipoke",
+  "w": 16,
+  "h": 11
+ },
+ "i:c9:2": {
+  "archivo": "i_c9_2",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:3": {
+  "archivo": "i_c9_3",
+  "nombre": "🛒 Tienda",
+  "w": 12,
+  "h": 9
+ },
+ "i:c9:4": {
+  "archivo": "i_c9_4",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:5": {
+  "archivo": "i_c9_5",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:6": {
+  "archivo": "i_c9_6",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:7": {
+  "archivo": "i_c9_7",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:8": {
+  "archivo": "i_c9_8",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:9": {
+  "archivo": "i_c9_9",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:10": {
+  "archivo": "i_c9_10",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:11": {
+  "archivo": "i_c9_11",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:12": {
+  "archivo": "i_c9_12",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "i:c9:13": {
+  "archivo": "i_c9_13",
+  "nombre": "🏠 Casa",
+  "w": 10,
+  "h": 8
+ },
+ "u9": {
+  "archivo": "u9",
+  "nombre": "🕳️ Cueva de Núcleo",
+  "w": 32,
+  "h": 22
+ },
+ "q0": {
+  "archivo": "q0",
+  "nombre": "⛩️ Santuario de Zefirón",
+  "w": 20,
+  "h": 26
+ },
+ "q1": {
+  "archivo": "q1",
+  "nombre": "⛩️ Santuario de Abisarkon",
+  "w": 20,
+  "h": 26
+ },
+ "q2": {
+  "archivo": "q2",
+  "nombre": "⛩️ Santuario de Terramut",
+  "w": 20,
+  "h": 26
+ }
+}
