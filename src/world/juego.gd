@@ -57,6 +57,29 @@ func _ready() -> void:
 	if not Mapa.existe(Partida.mapa):
 		Partida.nueva()
 	await _cargar_mapa(Partida.mapa, Vector2i(Partida.x, Partida.y), Partida.dir, false)
+	if Partida.equipo.is_empty() and OS.get_cmdline_user_args().is_empty():
+		await _elegir_companero()
+
+func _elegir_companero() -> void:
+	ocupado = true
+	await dialogo.decir(["¡Bienvenido al mundo de los Digipokes!", "Antes de salir de casa, elige a tu compañero de aventuras."], "Mamá")
+	var ids: Array[int] = [0, 1, 2]
+	var elegido: int = -1
+	while elegido < 0:
+		var ops: Array = []
+		for id in ids:
+			ops.append("%s  (tipo %s)" % [Reglas.nombre(id, 5), Reglas.tipo(id)])
+		var r: int = await selector.elegir("Elige a tu compañero", ops)
+		if r < 0:
+			continue
+		var sub: int = await selector.elegir("¿%s será tu compañero?" % Reglas.nombre(ids[r], 5), ["Sí", "No"])
+		if sub == 0:
+			elegido = r
+	var c: Dictionary = Criatura.nueva(ids[elegido], 5)
+	Partida.agregar(c)
+	Partida.guardar()
+	await dialogo.decir(["¡%s se une a tu equipo!" % Criatura.nombre(c), "Cuídalo mucho. Habla con la gente, explora y gana las ocho medallas."])
+	ocupado = false
 
 func _crear_hud() -> void:
 	var capa: CanvasLayer = CanvasLayer.new()
@@ -269,7 +292,7 @@ func _es_entrenador(i: int) -> bool:
 ## Un entrenador que mira hacia ti desde hasta 4 casillas, sin nada en medio.
 func _entrenador_que_ve() -> int:
 	for i in ent_pos:
-		if not ent_activa.get(i, false) or not _es_entrenador(i):
+		if not ent_activa.get(i, false) or not _es_entrenador(i) or Partida.hecho("venc:" + _clave(int(i))):
 			continue
 		var e: Dictionary = mapa.entidades[i]
 		if not e.has("d"):
@@ -416,6 +439,7 @@ func _hablar(i: int) -> void:
 func _hablar_npc(i: int, e: Dictionary) -> void:
 	var rol: String = str(e.get("rol", ""))
 	if str(e.get("acc", "")) == "curar" or rol == "mama" or rol == "enfermera":
+		Partida.curar_equipo()
 		await _decir([_frase(rol, "a"), "✨ Tu equipo se ha recuperado por completo."], "Mamá" if rol == "mama" else "Enfermera")
 		return
 	if e.has("regalo") and not Partida.hecho(_clave(i)):
@@ -444,14 +468,15 @@ func _empujar_roca(i: int) -> void:
 func _retar(i: int, te_vio: bool) -> void:
 	var e: Dictionary = mapa.entidades[i]
 	var t: String = str(e.get("t", "rival"))
+	var clave_v: String = "venc:" + _clave(i)
 	var nombre: String = "Entrenador"
 	var frase: String = "¡Combatamos!"
 	var ent: Array = Datos.cargar("entrenadores")
 	var h: int = absi(_clave(i).hash())
+	var gims: Array = Datos.cargar("gimnasios")
+	var z: int = clampi(int(e.get("z", maxi(0, mapa.zona))), 0, gims.size() - 1)
 	match t:
 		"lider":
-			var gims: Array = Datos.cargar("gimnasios")
-			var z: int = clampi(int(e.get("z", 0)), 0, gims.size() - 1)
 			nombre = "Líder " + str(gims[z][0])
 			frase = "Soy el líder del gimnasio de tipo %s. ¡Demuestra lo que vales!" % str(gims[z][1])
 		"jefe":
@@ -467,32 +492,110 @@ func _retar(i: int, te_vio: bool) -> void:
 			var d: Dictionary = ent[h % ent.size()]
 			nombre = str(d["n"])
 			frase = str(d["f"])
+	if Partida.hecho(clave_v):
+		await _decir(["Buen combate. Me has dado una lección."], nombre)
+		return
+	if Partida.equipo.is_empty() or not Partida.hay_vivos():
+		await _decir(["Vuelve cuando tu equipo esté en condiciones. Descansa en el Centro Digipoke."], nombre)
+		return
 	var lineas: Array = []
 	if te_vio:
 		lineas.append("¡Te ha visto!")
 	lineas.append(frase)
 	await _decir(lineas, nombre)
-	await _combate(i, nombre)
+	var rivales: Array = _equipo_rival(i, e, t, z)
+	var premio: int = int(rivales[rivales.size() - 1].nivel) * 14
+	var res: Dictionary = await _correr_combate(rivales, false, nombre, premio)
+	if res.get("gano", false):
+		Partida.marcar(clave_v)
+		if t == "lider" and not Partida.hecho("medalla:%d" % z):
+			Partida.marcar("medalla:%d" % z)
+			Partida.medallas += 1
+			await _decir(["¡Has ganado la %s!" % str(gims[z][4]), "Ya tienes %d medalla(s)." % Partida.medallas], "")
+		if t == "jefe" and Partida.medallas >= 8:
+			Partida.campeon = true
+		Partida.guardar()
+	elif not Partida.hay_vivos():
+		await _derrota()
 
-## Aquí se abrirá la pantalla de combate (siguiente fase del plan).
-func _combate(_i: int, rival: String) -> void:
-	await _decir(["[Combate contra %s]" % rival, "El combate jugable se conecta en la próxima entrega. Por ahora puedes seguir explorando."])
-
-func _encuentro() -> void:
+## Pool de especies comunes de una zona (y de un tipo, si se pide).
+func _pool(z: int, tipo: String = "") -> Array[int]:
 	var lista: Array = Datos.cargar("especies")
-	var z: int = maxi(0, mapa.zona)
-	var candidatos: Array[int] = []
+	var r: Array[int] = []
 	for id in lista.size():
 		var s: Dictionary = lista[id]
-		if s.get("leg", false) or s.get("jefe", false) or s.get("mit", false):
+		if id < 3 or s.get("leg", false) or s.get("jefe", false) or s.get("mit", false):
 			continue
-		if absi(int(s.get("mapa", 0)) - z) <= 1:
-			candidatos.append(id)
-	if candidatos.is_empty():
+		if tipo != "" and str(s["t"]) != tipo:
+			continue
+		if absi(int(s.get("mapa", 0)) - z) <= (1 if tipo == "" else 8):
+			r.append(id)
+	if r.is_empty():
+		for id in range(3, lista.size()):
+			r.append(id)
+	return r
+
+func _equipo_rival(i: int, e: Dictionary, t: String, z: int) -> Array:
+	var gims: Array = Datos.cargar("gimnasios")
+	var zz: int = maxi(0, mapa.zona)
+	var n: int = clampi(int(e.get("nE", 2)), 1, 6)
+	var base: int = 3 + zz * 8 + int(e.get("dif", 0)) * 2
+	var tipo: String = ""
+	if t == "lider":
+		n = int(gims[z][3])
+		base = int(gims[z][2])
+		tipo = str(gims[z][1])
+	elif t == "jefe" or t == "kai" or t == "villano":
+		n = 3
+		base = 5 + zz * 8
+	var pool: Array[int] = _pool(zz, tipo)
+	var r: Array = []
+	var rng: RandomNumberGenerator = RandomNumberGenerator.new()
+	rng.seed = absi(_clave(i).hash()) + 1
+	for k in n:
+		var id_e: int = pool[rng.randi() % pool.size()]
+		var nv: int = base - (n - 1 - k) * 2 + rng.randi_range(0, 2)
+		nv = maxi(2, nv)
+		r.append(Luchador.crear(id_e, nv, Criatura.ataques_para(id_e, nv)))
+	return r
+
+## Abre el combate, esconde el mundo mientras dura y devuelve el resultado.
+func _correr_combate(rivales: Array, es_salvaje: bool, nombre: String, premio: int) -> Dictionary:
+	ocupado = true
+	await _fade(1.0, 0.2)
+	remove_child(mundo)
+	jugador.visible = false
+	cam.current = false
+	await _fade(0.0, 0.2)
+	var res: Dictionary = await Combate.lanzar(self, Partida.equipo, rivales, es_salvaje, nombre, premio)
+	await _fade(1.0, 0.2)
+	add_child(mundo)
+	jugador.visible = true
+	cam.current = true
+	await _fade(0.0, 0.2)
+	ocupado = false
+	Partida.guardar()
+	return res
+
+func _derrota() -> void:
+	await _decir(["Todos tus Digipokes están agotados...", "Corres a casa, donde te recuperas."])
+	Partida.curar_equipo()
+	Partida.monedas = maxi(0, Partida.monedas - Partida.monedas / 4)
+	var p: Mapa = Mapa.cargar("p")
+	var f: Vector2i = p.punto_llegada("", 0)
+	await _cargar_mapa("p", f, Vector2i(0, 1))
+
+func _encuentro() -> void:
+	if Partida.equipo.is_empty() or not Partida.hay_vivos():
 		return
-	var id_e: int = candidatos[randi() % candidatos.size()]
+	var z: int = maxi(0, mapa.zona)
+	var pool: Array[int] = _pool(z)
+	var id_e: int = pool[randi() % pool.size()]
 	var nivel: int = 3 + z * 8 + randi() % 4
-	await _decir(["¡Un %s salvaje (Nv. %d) apareció entre la hierba!" % [Reglas.nombre(id_e, nivel), nivel], "[El combate se conecta en la próxima entrega.]"])
+	var rival: Luchador = Luchador.crear(id_e, nivel, Criatura.ataques_para(id_e, nivel))
+	var res: Dictionary = await _correr_combate([rival], true, "", 0)
+	if not res.get("gano", false) and not res.get("huyo", false) and not Partida.hay_vivos():
+		await _derrota()
 
 # ------------------------------------------------------------------ NPC que pasean
 

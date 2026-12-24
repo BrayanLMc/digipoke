@@ -46,6 +46,7 @@ func _init() -> void:
 	_pruebas_arte()
 	_pruebas_motor()
 	_pruebas_mundo()
+	_pruebas_equipo()
 	print("== %d pruebas, %d fallos ==" % [total, fallos])
 	quit(1 if fallos > 0 else 0)
 
@@ -248,3 +249,43 @@ func _pruebas_mundo() -> void:
 	Partida.nueva()
 	var dl: Dictionary = Datos.cargar("dialogos")
 	ok(dl.has("generico") and dl.has("mama") and dl.has("enfermera"), "hay diálogos por rol")
+
+func _pruebas_equipo() -> void:
+	var a1: Array = Criatura.ataques_para(0, 1)
+	ok(a1.size() == 2 and a1.has("normal0") and a1.has("fuego0"), "a nivel 1 se conocen 2 ataques")
+	ok(Criatura.ataques_para(0, 60).size() == 4, "a nivel 60 se conocen 4 ataques")
+	var d: Dictionary = Criatura.nueva(0, 1)
+	ok(int(d["ps"]) == 108, "una criatura nueva empieza con la vida llena")
+	var msgs: Array = Criatura.ganar_xp(d, 11)
+	ok(int(d["nivel"]) == 2 and msgs.size() >= 2, "11 puntos de experiencia suben del nivel 1 al 2")
+	ok(int(d["ps"]) > 108, "al subir de nivel gana vida")
+	var e: Dictionary = Criatura.nueva(0, 15)
+	var m2: Array = Criatura.ganar_xp(e, Criatura.xp_siguiente(15))
+	var evo: bool = false
+	for t in m2:
+		if str(t).contains("evolucionando"):
+			evo = true
+	ok(int(e["nivel"]) == 16 and evo and Criatura.nombre(e) == "Flamarok", "a nivel 16 evoluciona a Flamarok")
+	var l: Luchador = Criatura.a_luchador(e)
+	ok(l.nivel == 16 and l.ps == int(e["ps"]), "de criatura a luchador conserva nivel y vida")
+	Partida.nueva()
+	Partida.agregar(Criatura.nueva(1, 7))
+	for i in 6:
+		Partida.agregar(Criatura.nueva(3, 3))
+	ok(Partida.equipo.size() == 6 and Partida.caja.size() == 1, "el equipo admite 6 y el resto va a la caja")
+	Partida.equipo[0]["ps"] = 1
+	ok(Partida.hay_vivos(), "hay Digipokes en pie")
+	Partida.curar_equipo()
+	ok(int(Partida.equipo[0]["ps"]) == Criatura.ps_max(Partida.equipo[0]), "curar el equipo llena la vida")
+	ok(Partida.guardar("user://prueba2.json"), "se guarda un equipo")
+	Partida.nueva()
+	ok(Partida.cargar("user://prueba2.json") and Partida.equipo.size() == 6 and typeof(Partida.equipo[0]["nivel"]) == TYPE_INT, "el equipo guardado se recupera con números enteros")
+	Partida.nueva()
+	var tex: Texture2D = Arte.provisional(5, 1)
+	ok(tex != null and tex.get_width() == 512, "hay dibujo provisional para cualquier Digipoke")
+	var mt: MotorCombate = MotorCombate.new(7)
+	var yo: Luchador = Criatura.a_luchador(Criatura.nueva(0, 20))
+	var el: Luchador = Criatura.a_luchador(Criatura.nueva(5, 20))
+	var ps0: int = el.ps
+	mt.usar_ataque(yo, el, str(yo.ataques[0]))
+	ok(el.ps <= ps0, "un ataque de un Digipoke del equipo funciona con el motor")

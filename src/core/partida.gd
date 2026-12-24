@@ -14,6 +14,8 @@ static var monedas: int = 300
 static var medallas: int = 0
 static var campeon: bool = false
 static var pasos: int = 0
+static var equipo: Array = []   # hasta 6 criaturas (ver Criatura)
+static var caja: Array = []     # las que no caben en el equipo
 
 static func nueva() -> void:
 	mapa = "p"
@@ -26,6 +28,25 @@ static func nueva() -> void:
 	medallas = 0
 	campeon = false
 	pasos = 0
+	equipo = []
+	caja = []
+
+static func curar_equipo() -> void:
+	for d in equipo:
+		d["ps"] = Criatura.ps_max(d)
+
+static func hay_vivos() -> bool:
+	for d in equipo:
+		if int(d["ps"]) > 0:
+			return true
+	return false
+
+static func agregar(d: Dictionary) -> String:
+	if equipo.size() < 6:
+		equipo.append(d)
+		return "equipo"
+	caja.append(d)
+	return "caja"
 
 static func marcar(clave: String) -> void:
 	banderas[clave] = true
@@ -39,7 +60,7 @@ static func dar(item: String, n: int = 1) -> void:
 static func a_dic() -> Dictionary:
 	return {"mapa": mapa, "x": x, "y": y, "dir": [dir.x, dir.y], "banderas": banderas,
 		"inventario": inventario, "monedas": monedas, "medallas": medallas,
-		"campeon": campeon, "pasos": pasos}
+		"campeon": campeon, "pasos": pasos, "equipo": equipo, "caja": caja}
 
 static func desde_dic(d: Dictionary) -> void:
 	mapa = str(d.get("mapa", "p"))
@@ -53,6 +74,8 @@ static func desde_dic(d: Dictionary) -> void:
 	medallas = int(d.get("medallas", 0))
 	campeon = bool(d.get("campeon", false))
 	pasos = int(d.get("pasos", 0))
+	equipo = _enteros(d.get("equipo", []))
+	caja = _enteros(d.get("caja", []))
 
 static func guardar(ruta: String = ARCHIVO) -> bool:
 	var f: FileAccess = FileAccess.open(ruta, FileAccess.WRITE)
@@ -73,3 +96,15 @@ static func cargar(ruta: String = ARCHIVO) -> bool:
 		return false
 	desde_dic(d)
 	return true
+
+## JSON devuelve números decimales: los convierte otra vez en enteros.
+static func _enteros(lista: Array) -> Array:
+	var r: Array = []
+	for c in lista:
+		var d: Dictionary = c
+		d["id"] = int(d["id"])
+		d["nivel"] = int(d["nivel"])
+		d["ps"] = int(d["ps"])
+		d["xp"] = int(d["xp"])
+		r.append(d)
+	return r
